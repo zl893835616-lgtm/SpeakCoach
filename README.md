@@ -1,4 +1,5 @@
 # SpeakCoach
+**[下载 SpeakCoach 1.0.0 Windows 安装包](https://github.com/zl893835616-lgtm/SpeakCoach/releases/download/v1.0.0/SpeakCoach-1.0.0-Windows-x64-Setup.zip)**
 <img width="1205" height="763" alt="image" src="https://github.com/user-attachments/assets/e1f41422-3f0c-4e1f-ab3d-eca55ebdc259" />
 
 **在正式汇报前，先完整练一遍。**
